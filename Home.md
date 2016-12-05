@@ -1,6 +1,9 @@
 Welcome to the CMAQ wiki!
+Home of the following documentation.
+1) CMAQ OGD 
+2) 
 
-CMAQ OGD: About This Manual
+CMAQ Operational Guidance Document: About this manual
 
 This manual is an operational guidance document for users of the CMAQ modeling system, and is designed to support the installation, configuration, and execution of CMAQ on Linux systems. CMAQ users should be familiar with Linux scripting conventions and have some familiarity with the Fortran programming language. Users should also have some familiarity with atmospheric structure, and the physical and chemical processes that occur in the atmosphere.
 
