@@ -4,7 +4,7 @@ CMAQ OGD: About This Manual
 
 This manual is an operational guidance document for users of the CMAQ modeling system, and is designed to support the installation, configuration, and execution of CMAQ on Linux systems. CMAQ users should be familiar with Linux scripting conventions and have some familiarity with the Fortran programming language. Users should also have some familiarity with atmospheric structure, and the physical and chemical processes that occur in the atmosphere.
 
-[[Introductory|/CMAQ_OGD_intro.md ]] and [[overview|/CMAQ_OGD_overview.md]] sections present the CMAQ concepts, terminology, installation instructions, and guidance on running the tutorial simulation distributed with the model. The [[input model sections/CMAQ_OGD_input_files.md]] on developing meteorology and emissions for CMAQ present the basic concepts and the availability of models that generate these CMAQ inputs, and describe how to configure these systems to produce input for CMAQ. In brief, the following sections are included in this manual:
+[[Introductory|/CMAQ_OGD_intro.md ]] and [[overview|/CMAQ_OGD_overview.md]] sections present the CMAQ concepts, terminology, installation instructions, and guidance on running the tutorial simulation distributed with the model. The [[input model sections|/CMAQ_OGD_input_files.md]] on developing meteorology and emissions for CMAQ present the basic concepts and the availability of models that generate these CMAQ inputs, and describe how to configure these systems to produce input for CMAQ. In brief, the following sections are included in this manual:
 
 Section 4 provides an overview of the science used in CMAQ
 Section 5 describes computer system requirements and installation
