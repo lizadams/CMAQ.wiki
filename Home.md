@@ -1,7 +1,4 @@
-Welcome to the CMAQ wiki!
-Home of the following documentation.
-1) CMAQ OGD 
-2) 
+Welcome to the CMAQ documentation wiki!
 
 CMAQ Operational Guidance Document: About this manual
 
@@ -16,10 +13,10 @@ This manual is an operational guidance document for users of the CMAQ modeling s
 [[Chapter 8|/CMAQ_OGD_input_files.md]] describes CMAQ input and output files
 [[Chapter 9|/??]] discusses how to define modeling grids, vertical layers, and chemical mechanisms
 Chapter 10 describes how to set up CMAQ for new simulations
-Chapter 11 provides CMAQ code management and development guidelines
-Chapter 12 describes analysis options for CMAQ output
-Chapter 13 describes how to obtain support for CMAQ
-Appendix A describes the CMAQ Chemical Mechanisms and Species
-Glossary contains a list of technical terms and their definitions
+[[Chapter 11|/??]] provides CMAQ code management and development guidelines
+[Chapter 12|/??]] describes analysis options for CMAQ output
+[Chapter 13|/??]] describes how to obtain support for CMAQ
+[[Appendix A|/??]] describes the CMAQ Chemical Mechanisms and Species
+[[Glossary|/??]] contains a list of technical terms and their definitions
 
 [[Next: Introduction |/CMAQ_OGD_intro.md]]
