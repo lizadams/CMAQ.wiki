@@ -6,21 +6,21 @@ This manual is an operational guidance document for users of the CMAQ modeling s
 
 In brief, the following sections are included in this manual:
 
-[[Section 1|/CMAQ_OGD_ch01_intro.md ]] presents the CMAQ concepts, terminology, installation instructions, and guidance on running the tutorial simulation distributed with the model.
+[[Chapter 1|/CMAQ_OGD_ch01_intro.md ]] presents the CMAQ concepts, terminology, installation instructions, and guidance on running the tutorial simulation distributed with the model.
 
-[[Section 1b |/??]] provides information on how to develop the meteorology and emissions for CMAQ present the basic concepts and the availability of models that generate these CMAQ inputs, and describe how to configure these systems to produce input for CMAQ.
+[[Chapter 1b |/??]] provides information on how to develop the meteorology and emissions for CMAQ present the basic concepts and the availability of models that generate these CMAQ inputs, and describe how to configure these systems to produce input for CMAQ.
 
-[[Section 2|/CMAQ_OGD_ch02_overview.md]] provides an overview of CMAQ.
+[[Chapter 2|/CMAQ_OGD_ch02_overview.md]] provides an overview of CMAQ.
 
-[[Section 3|/CMAQ_OGD_ch03_features.md]] provides a list of new and retired features of CMAQ.
+[[Chapter 3|/CMAQ_OGD_ch03_features.md]] provides a list of new and retired features of CMAQ.
 
-[[Section 4|/CMAQ_OGD_ch04_science.md]] provides an explanation of the science used in CMAQ.
+[[Chapter 4|/CMAQ_OGD_ch04_science.md]] provides an explanation of the science used in CMAQ.
 
-[[Section 5|/CMAQ_OGD_ch05_sys_req.md]] describes computer system requirements and installation.
+[[Chapter 5|/CMAQ_OGD_ch05_sys_req.md]] describes computer system requirements and installation.
 
-[[Section 6|/CMAQ_OGD_ch06_req_lib.md]] discusses the required libraries including the Input/Output Applications Programming Interface (I/O API) and netCDF.
+[[Chapter 6|/CMAQ_OGD_ch06_req_lib.md]] discusses the required libraries including the Input/Output Applications Programming Interface (I/O API) and netCDF.
 
-[[Section 7|/CMAQ_OGD_ch07_programs_libraries.md]] describes the CMAQ programs. 
+[[Chapter 7|/CMAQ_OGD_ch07_programs_libraries.md]] describes the CMAQ programs. 
 
 [[Chapter 8|/CMAQ_OGD_ch08_input_files.md]] describes CMAQ input and output files.
 
